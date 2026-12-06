@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#D91421" />
+  <title>Kedai Gen Z — Wonton Chili Oil, Sempol, Boba &amp; Minuman Segar</title>
+  <meta
+    name="description"
+    content="Kedai Gen Z menjual Wonton Chili Oil 10K, Sempol 1K, Boba 8K, Thai Tea 5K, Es Teh Jumbo 5K (Teh Hijau & Original), dan Pop Ice 5K. Pesan cepat dan mudah!"
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/booth-kedai.jpg" />
+
+  <!-- Open Graph / WhatsApp & Social Media Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Kedai Gen Z" />
+  <meta property="og:title" content="Kedai Gen Z — Wonton Chili Oil, Sempol, Boba &amp; Minuman Segar" />
+  <meta
+    property="og:description"
+    content="Jajanan & minuman kekinian mulai Rp 1.000! Wonton Chili Oil 10K, Sempol 1K, Boba 8K, Thai Tea 5K, Es Teh Jumbo 5K & Pop Ice 5K."
+  />
+  <meta property="og:image" content="assets/images/booth-kedai.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kedai Gen Z — Jajanan &amp; Minuman Kekinian" />
+  <meta
+    name="twitter:description"
+    content="Wonton Chili Oil 10K, Sempol 1K, Boba 8K, Thai Tea 5K, Es Teh Jumbo 5K & Pop Ice 5K. Terima Tunai & QRIS!"
+  />
+  <meta name="twitter:image" content="assets/images/booth-kedai.jpg" />
+
+  <!-- Google Fonts: Fredoka (playful bold banner vibe) & Plus Jakarta Sans (clean modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#beranda" class="brand-logo" aria-label="Kedai Gen Z Beranda">
+        <span class="brand-badge">Kedai Gen Z</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#menu">Daftar Menu</a>
+        <a href="#paket">Paket Hemat</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="btn-cart-nav"
+          id="openCartNavBtn"
+          aria-label="Buka keranjang pesanan"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-nav-label">Pesanan</span>
+          <span class="cart-badge" id="navCartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#beranda" class="mobile-nav-link active">Beranda</a>
+      <a href="#menu" class="mobile-nav-link">Daftar Menu</a>
+      <a href="#paket" class="mobile-nav-link">Paket Hemat</a>
+      <a href="#cara-pesan" class="mobile-nav-link">Cara Pesan</a>
+      <a href="#lokasi" class="mobile-nav-link">Lokasi &amp; Jam Buka</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Inspired directly by the red-yellow Kedai Gen Z banner) -->
+    <section class="hero" id="beranda">
+      <!-- Subtle halftone/polka decorative patterns inspired by the physical banner -->
+      <div class="hero-pattern hero-pattern-tr" aria-hidden="true"></div>
+      <div class="hero-pattern hero-pattern-bl" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pill-dot" id="heroStatusDot"></span>
+            <span id="heroOpenStatus">Jajanan &amp; Minuman Kekinian • Harga Ramah Kantong</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="banner-wordmark">Kedai Gen Z</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Pedas nampol <strong>Wonton Chili Oil 10K</strong>, gurihnya <strong>Sempol 1K</strong>, sampai segarnya <strong>Boba, Thai Tea &amp; Es Teh Jumbo</strong>. Siap nemenin nongkrong dan ngemil setiap hari!
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-yellow btn-lg">
+              <span>Lihat Daftar Menu</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="#paket" class="btn btn-outline-light btn-lg">
+              <span>Lihat Paket Hemat</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>Mulai 1K</strong>
+              <span>Harga Pelajar</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>7 Menu</strong>
+              <span>Makanan &amp; Minuman</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>100% Fresh</strong>
+              <span>Dibuat Langsung</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Collage (mirrors the 6-photo showcase feel on the banner) -->
+        <div class="hero-visual">
+          <div class="hero-bento">
+            <div class="bento-main">
+              <img
+                src="assets/images/wonton-chili-oil.jpg"
+                alt="Wonton Chili Oil Kedai Gen Z"
+                loading="eager"
+              />
+              <div class="bento-tag bento-tag-top">🔥 Best Seller</div>
+              <div class="bento-caption">
+                <span>Wonton Chili Oil</span>
+                <strong>10K</strong>
+              </div>
+            </div>
+
+            <div class="bento-side">
+              <div class="bento-small">
+                <img
+                  src="assets/images/boba.jpg"
+                  alt="Boba Brown Sugar Kedai Gen Z"
+                  loading="eager"
+                />
+                <div class="bento-caption-sm">
+                  <span>Boba</span>
+                  <strong>8K</strong>
+                </div>
+              </div>
+
+              <div class="bento-small">
+                <img
+                  src="assets/images/sempol.jpg"
+                  alt="Sempol Ayam Crispy Kedai Gen Z"
+                  loading="eager"
+                />
+                <div class="bento-caption-sm">
+                  <span>Sempol</span>
+                  <strong>1K</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yellow Ticker Strip (High-energy banner accent) -->
+    <div class="menu-strip" aria-label="Ringkasan menu dan harga">
+      <div class="container strip-items">
+        <span>🌶️ Wonton Chili Oil <strong>10K</strong></span>
+        <span>🍢 Sempol <strong>1K</strong></span>
+        <span>🧋 Boba <strong>8K</strong></span>
+        <span>🧡 Thai Tea <strong>5K</strong></span>
+        <span>🧊 Es Teh Jumbo <strong>5K</strong> (Hijau &amp; Original)</span>
+        <span>🥤 Pop Ice <strong>5K</strong> (Aneka Rasa)</span>
+      </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Menjual :</span>
+          <h2 class="section-title">Daftar Menu Kedai Gen Z</h2>
+          <p class="section-desc">
+            Pilih menu favoritmu dan masukkan ke keranjang. Pesananmu tersimpan otomatis meski halaman di-refresh!
+          </p>
+
+          <!-- Category Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori menu">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+              Semua Menu <span class="tab-count">7</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="makanan" role="tab" aria-selected="false">
+              Makanan <span class="tab-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="minuman" role="tab" aria-selected="false">
+              Minuman <span class="tab-count">5</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Grid rendered & hydrated by script.js -->
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Paket Hemat & Keunggulan Section -->
+    <section class="section combo-section" id="paket">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Rekomendasi Favorit</span>
+          <h2 class="section-title">Paket Combo Anti Ribet</h2>
+          <p class="section-desc">
+            Kombinasi paling laris buat nemenin santai, belajar, atau kumpul bareng teman.
+          </p>
+        </div>
+
+        <div class="combo-grid">
+          <article class="combo-card">
+            <div class="combo-badge">Paling Laris</div>
+            <h3>Combo Pedas Segar</h3>
+            <p class="combo-items">1× Wonton Chili Oil + 1× Es Teh Jumbo (Original / Hijau)</p>
+            <div class="combo-footer">
+              <div class="combo-price">
+                <span class="price-label">Total Hanya</span>
+                <strong>Rp 15.000</strong>
+              </div>
+              <button
+                type="button"
+                class="btn btn-red btn-sm"
+                data-combo="pedas-segar"
+              >
+                + Pilih Combo
+              </button>
+            </div>
+          </article>
+
+          <article class="combo-card combo-card-featured">
+            <div class="combo-badge combo-badge-yellow">Favorit Nongkrong</div>
+            <h3>Combo Jajan Puas</h3>
+            <p class="combo-items">5× Sempol Crispy + 1× Boba Brown Sugar</p>
+            <div class="combo-footer">
+              <div class="combo-price">
+                <span class="price-label">Total Hanya</span>
+                <strong>Rp 13.000</strong>
+              </div>
+              <button
+                type="button"
+                class="btn btn-yellow btn-sm"
+                data-combo="jajan-puas"
+              >
+                + Pilih Combo
+              </button>
+            </div>
+          </article>
+
+          <article class="combo-card">
+            <div class="combo-badge">Hemat Banget</div>
+            <h3>Combo Santai 10K</h3>
+            <p class="combo-items">5× Sempol Crispy + 1× Thai Tea / Es Teh Jumbo</p>
+            <div class="combo-footer">
+              <div class="combo-price">
+                <span class="price-label">Total Hanya</span>
+                <strong>Rp 10.000</strong>
+              </div>
+              <button
+                type="button"
+                class="btn btn-red btn-sm"
+                data-combo="santai-10k"
+              >
+                + Pilih Combo
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Value Props -->
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💸</div>
+            <h3>Harga Ramah Kantong</h3>
+            <p>Jajanan enak mulai dari Rp 1.000 sampai Rp 10.000 saja, pas buat kantong pelajar &amp; mahasiswa.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔥</div>
+            <h3>Fresh &amp; Chili Oil Nampol</h3>
+            <p>Wonton &amp; sempol disajikan hangat dengan chili oil racikan khas yang pedas gurih bikin nagih.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Order Cepat via WA</h3>
+            <p>Tinggal pilih menu di website, total otomatis terhitung, dan langsung terkirim ke WhatsApp kami.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara Pesan Section -->
+    <section class="section steps-section" id="cara-pesan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Gampang Banget</span>
+          <h2 class="section-title">Cara Pesan di Kedai Gen Z</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Pilih Menu Favorit</h3>
+            <p>Klik tombol <strong>+ Tambah</strong> pada menu makanan atau minuman yang kamu mau.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Cek Total &amp; Catatan</h3>
+            <p>Buka keranjang pesanan, tulis request (misal: pedas sedang / es sedikit) jika ada.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Kirim ke WhatsApp</h3>
+            <p>Klik tombol WhatsApp, pesan otomatis terformat rapi ke nomor <strong>0831-3697-1932</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni Pelanggan Section -->
+    <section class="section reviews-section" id="ulasan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Kata Pelanggan</span>
+          <h2 class="section-title">Disukai Anak Nongkrong &amp; Pelajar</h2>
+          <p class="section-desc">
+            Harga bersahabat, rasa juara—ini kata mereka yang sudah langganan di Kedai Gen Z.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-quote">
+              “Wonton Chili Oil-nya pedes gurih nampol banget! 10 ribu udah kenyang, paling pas ditemenin Es Teh Jumbo.”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">N</span>
+              <div>
+                <strong>Nadia P.</strong>
+                <span>Pelanggan Langganan</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-quote">
+              “Sempol seribuan tapi gurih &amp; crispy, beli 5 tusuk plus Boba 8K udah puas banget buat ngemil sore.”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">R</span>
+              <div>
+                <strong>Rizky A.</strong>
+                <span>Mahasiswa</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <p class="review-quote">
+              “Minumannya seger semua, bisa pilih Pop Ice aneka rasa sama Thai Tea 5K. Bayar pakai QRIS juga gampang!”
+            </p>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">D</span>
+              <div>
+                <strong>Dina M.</strong>
+                <span>Pelajar SMA</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi Kedai, Foto Booth Asli, Jam Buka & Pembayaran -->
+    <section class="section location-section" id="lokasi">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Kunjungi Kedai Kami</span>
+          <h2 class="section-title">Lokasi, Jam Buka &amp; Pembayaran</h2>
+          <p class="section-desc">
+            Mampir langsung ke booth Kedai Gen Z atau pesan dulu lewat keranjang biar tinggal ambil tanpa antre!
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Foto Booth Asli Kedai Gen Z -->
+          <div class="booth-card">
+            <div class="booth-photo-wrap">
+              <img
+                src="assets/images/booth-kedai.jpg"
+                alt="Foto booth asli Kedai Gen Z dengan banner merah kuning"
+                loading="lazy"
+              />
+              <span class="booth-badge">📍 Booth Asli Kedai Gen Z</span>
+            </div>
+            <div class="booth-caption">
+              <p>
+                Cari banner merah-kuning bertuliskan <strong>Kedai Gen Z</strong>. Semua pesanan dibuat fresh langsung di tempat!
+              </p>
+            </div>
+          </div>
+
+          <!-- Info Jam Buka, Alamat, Maps & Metode Pembayaran -->
+          <div class="location-info-card">
+            <div class="status-banner" id="storeStatusBanner">
+              <span class="status-indicator" id="storeStatusDot"></span>
+              <div>
+                <strong id="storeStatusTitle">Sedang Buka Sekarang</strong>
+                <span id="storeStatusSub">Buka setiap hari pukul 10.00 – 21.00 WIB</span>
+              </div>
+            </div>
+
+            <div class="info-list">
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">🕒</div>
+                <div>
+                  <h3>Jam Operasional</h3>
+                  <!-- Ganti jam operasional sesuai jadwal kedai Anda (ubah juga OPEN_HOUR & CLOSE_HOUR di script.js) -->
+                  <p>Senin – Minggu: <strong>10.00 – 21.00 WIB</strong></p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">📍</div>
+                <div>
+                  <h3>Titik Lokasi Kedai</h3>
+                  <p id="storeAddressText">
+                    Booth Kedai Gen Z — Koordinat <strong>5°08'09.6"S 105°00'52.9"E</strong>. Klik peta atau tombol Google Maps di bawah untuk rute langsung.
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon" aria-hidden="true">💳</div>
+                <div>
+                  <h3>Metode Pembayaran</h3>
+                  <div class="payment-badges">
+                    <span class="pay-badge">💵 Tunai (Cash)</span>
+                    <span class="pay-badge pay-badge-qris">📱 QRIS (Semua E-Wallet &amp; Bank)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps?q=-5.136,105.014694"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-red btn-block"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Buka di Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Google Maps Pin: 5°08'09.6"S 105°00'52.9"E -->
+        <div class="map-embed-card">
+          <iframe
+            title="Peta Lokasi Kedai Gen Z"
+            src="https://maps.google.com/maps?q=-5.136,105.014694&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Conversion Banner (Full Red-Yellow Brand Power) -->
+    <section class="cta-banner">
+      <div class="cta-pattern" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <div class="cta-text">
+          <h2>Laper atau Haus? Gas Pesan Sekarang!</h2>
+          <p>
+            Pilih menu favoritmu ke keranjang atau klik tombol WhatsApp di pojok kanan bawah (<strong>0831-3697-1932</strong>) untuk langsung memesan.
+          </p>
+        </div>
+        <a href="#menu" class="btn btn-yellow btn-xl">
+          <span>Pilih Menu Sekarang</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-badge">Kedai Gen Z</span>
+        <p>
+          Kedai jajanan &amp; minuman segar kekinian dengan cita rasa juara dan harga bersahabat untuk semua kalangan.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menu Andalan</h4>
+        <ul>
+          <li><a href="#menu">Wonton Chili Oil — 10K</a></li>
+          <li><a href="#menu">Sempol — 1K</a></li>
+          <li><a href="#menu">Boba — 8K</a></li>
+          <li><a href="#menu">Thai Tea — 5K</a></li>
+          <li><a href="#menu">Es Teh Jumbo — 5K</a></li>
+          <li><a href="#menu">Pop Ice Aneka Rasa — 5K</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak &amp; Pemesanan</h4>
+        <ul>
+          <li>WhatsApp: 0831-3697-1932</li>
+          <li>Buka Setiap Hari: 10.00 – 21.00 WIB</li>
+          <li>Pembayaran: Tunai &amp; QRIS</li>
+          <li><a href="#lokasi">Lihat Lokasi Kedai</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> Kedai Gen Z. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Cart Bar (appears when cart has >= 1 item) -->
+  <div class="sticky-cart-bar" id="stickyCartBar" aria-hidden="true">
+    <div class="sticky-cart-info">
+      <span class="sticky-cart-count" id="stickyCartCount">0 item</span>
+      <strong class="sticky-cart-total" id="stickyCartTotal">Rp 0</strong>
+    </div>
+    <button type="button" class="btn btn-yellow sticky-cart-btn" id="openCartBarBtn">
+      Lihat Keranjang →
+    </button>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/6283136971932?text=Halo%20Kedai%20Gen%20Z%2C%20saya%20mau%20pesan%20dong!"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    id="waFloat"
+    aria-label="Chat WhatsApp Kedai Gen Z di 083136971932"
+  >
+    <span class="wa-float-tooltip">Pesan via WA</span>
+    <span class="wa-float-circle">
+      <svg class="wa-icon-lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.22-3.75.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.9-9.89 9.9Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+      </svg>
+    </span>
+  </a>
+
+  <!-- Slide-Over Cart / Order Modal -->
+  <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartDrawerTitle"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <div>
+        <h2 id="cartDrawerTitle">Keranjang Pesanan</h2>
+        <p class="cart-subtitle">Langsung terkirim ke WhatsApp Kedai Gen Z</p>
+      </div>
+      <button type="button" class="btn-icon-close" id="closeCartBtn" aria-label="Tutup keranjang">
+        &times;
+      </button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <!-- Rendered dynamically -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-form">
+        <div class="form-group">
+          <label>Metode Pengambilan</label>
+          <div class="segmented-control" role="radiogroup" aria-label="Metode pengambilan pesanan">
+            <button type="button" class="seg-btn active" data-order-type="Ambil di Kedai (Take Away)">
+              🛍️ Ambil di Kedai
+            </button>
+            <button type="button" class="seg-btn" data-order-type="Antar (Delivery)">
+              🛵 Antar / Delivery
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group delivery-address-group" id="deliveryAddressGroup" hidden>
+          <label for="deliveryAddress">Alamat Pengiriman</label>
+          <input
+            type="text"
+            id="deliveryAddress"
+            placeholder="Tulis alamat lengkap / patokan rumah..."
+            autocomplete="street-address"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Metode Pembayaran</label>
+          <div class="segmented-control" role="radiogroup" aria-label="Metode pembayaran">
+            <button type="button" class="seg-btn active" data-payment-method="Tunai (Cash)">
+              💵 Tunai
+            </button>
+            <button type="button" class="seg-btn" data-payment-method="QRIS">
+              📱 QRIS
+            </button>
+          </div>
+          <p class="qris-cart-hint" id="qrisCartHint" hidden>
+            Kode QRIS dinamis sesuai total belanja akan muncul saat Anda klik tombol lanjut di bawah.
+          </p>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="customerName">Nama Pemesan</label>
+            <input
+              type="text"
+              id="customerName"
+              placeholder="Contoh: Raka"
+              autocomplete="name"
+            />
+          </div>
+          <div class="form-group">
+            <label for="orderNotes">Catatan (Opsional)</label>
+            <input
+              type="text"
+              id="orderNotes"
+              placeholder="Es sedikit / pisah saus"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-summary-row">
+        <span>Total Pembayaran</span>
+        <strong id="drawerCartTotal">Rp 0</strong>
+      </div>
+
+      <div class="cart-footer-actions">
+        <button type="button" class="btn btn-red btn-block btn-lg" id="checkoutWaBtn">
+          <span id="checkoutBtnLabel">Kirim Pesanan Sekarang</span>
+        </button>
+        <button type="button" class="btn-clear-cart" id="clearCartBtn">
+          Kosongkan Pesanan
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- QRIS Payment Modal -->
+  <div class="qris-backdrop" id="qrisBackdrop" aria-hidden="true"></div>
+  <div
+    class="qris-modal"
+    id="qrisModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="qrisModalTitle"
+    aria-hidden="true"
+  >
+    <div class="qris-modal-header">
+      <div>
+        <div class="qris-title-row">
+          <h2 id="qrisModalTitle">Pembayaran QRIS</h2>
+          <span class="qris-demo-pill" id="qrisDemoPill">Contoh Demo</span>
+        </div>
+        <p class="qris-modal-sub">Scan melalui DANA, GoPay, OVO, ShopeePay &amp; M-Banking</p>
+      </div>
+      <button type="button" class="btn-icon-close" id="closeQrisBtn" aria-label="Tutup modal QRIS">
+        &times;
+      </button>
+    </div>
+
+    <div class="qris-modal-body">
+      <div class="qris-amount-box">
+        <div>
+          <span class="qris-amount-label">Total Bayar • Kedai Gen Z</span>
+          <strong class="qris-amount-value" id="qrisTotalAmount">Rp 0</strong>
+        </div>
+        <div class="qris-amount-right">
+          <span class="qris-timer" id="qrisTimer" title="Batas waktu pembayaran">⏱ 15:00</span>
+          <button type="button" class="btn-copy-amount" id="copyQrisAmountBtn">
+            Salin Nominal
+          </button>
+        </div>
+      </div>
+
+      <div class="qris-canvas-wrap">
+        <canvas id="qrisCanvas" width="320" height="390" aria-label="Kode QRIS Kedai Gen Z"></canvas>
+      </div>
+
+      <ol class="qris-steps">
+        <li>Klik <strong>Download QRIS</strong> atau screenshot layar di atas.</li>
+        <li>Buka aplikasi e-wallet / M-Banking lalu pilih <strong>Scan QRIS</strong> dari galeri.</li>
+        <li>Setelah berhasil bayar, klik tombol konfirmasi di bawah untuk kirim pesanan &amp; bukti bayar ke WhatsApp.</li>
+      </ol>
+
+      <div class="qris-actions">
+        <button type="button" class="btn btn-yellow btn-block" id="downloadQrisBtn">
+          ⬇️ Download Gambar QRIS
+        </button>
+        <button type="button" class="btn btn-red btn-block btn-lg" id="confirmQrisPaidBtn">
+          ✅ Saya Sudah Bayar • Konfirmasi Pesanan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <script src="assets/js/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
